@@ -26,11 +26,11 @@
       "secondaryUrl": "https://github.com/KyroshKazehara/AGMM---All-GameModes-Modified/releases/download/v1.0/Agmm.-.Steam-1.0.zip"
     },
     "pc-beta": {
-      "title": "AGMM - BETA v0.1.5.6.2",
-      "version": "0.1.5.6.2",
-      "url": "https://github.com/KyroshKazehara/AGMM---All-GameModes-Modified/releases/download/v0.1.5.6.2/AGMM.AGMM.-.BETA.0.1.5.6.2.dll",
+      "title": "AGMM - BETA v0.1.5.6.3",
+      "version": "0.1.5.6.3",
+      "url": "https://github.com/KyroshKazehara/AGMM---All-GameModes-Modified/releases/download/v0.1.5.6.3/AGMM.AGMM.-.BETA.0.1.5.6.3.dll",
       "secondaryUrl": "",
-      "description": "AGMM - BETA 0.1.5.6.2\n\nCorreções\n- Ajustado o posicionamento dos botões customizados para evitar sobreposição e mantê-los dentro da tela.\n- Sabotar e Reportar permanecem nas posições originais do HUD.\n- Atualizado o número da versão para 0.1.5.6.2.\n\nBuild PC concluído com 0 erros. Permanecem avisos do GitInfo porque a pasta-fonte não está em um repositório Git.\n\nValidar o layout dos botões em partida e em diferentes proporções de tela."
+      "description": "CORREÇÃO DENOVO"
     }
   },
   "interfaceHtml": "",
